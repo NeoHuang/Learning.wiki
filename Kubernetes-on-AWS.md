@@ -29,3 +29,8 @@ nodes                   Node    t2.micro        0       0       eu-central-1b
 ```
 and set maxSize and minSize to 0
 
+# Second try on local machine (mac)
+
+https://kubernetes.io/docs/setup/learning-environment/minikube/#quickstart
+https://medium.com/google-cloud/deploy-go-application-to-kubernetes-in-30-seconds-ebff0f51d67b
+https://labs.play-with-k8s.com/
