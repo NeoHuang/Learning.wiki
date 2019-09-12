@@ -34,3 +34,4 @@ and set maxSize and minSize to 0
 - [minikube](https://kubernetes.io/docs/setup/learning-environment/minikube/#quickstart)
 - [k8s docker go](https://medium.com/google-cloud/deploy-go-application-to-kubernetes-in-30-seconds-ebff0f51d67b)
 - [play k8s](https://labs.play-with-k8s.com/)
+- [workshop](https://training.play-with-kubernetes.com/kubernetes-workshop/)
