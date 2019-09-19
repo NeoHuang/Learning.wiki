@@ -1,5 +1,18 @@
 create a project `test-k8s-252821` on google cloud
 
+Dockerfile
+```
+FROM alpine:3.4
+
+RUN apk -U add ca-certificates
+
+EXPOSE 1234
+
+ADD test-docker /bin/test-docker
+
+CMD ["test-docker"]
+```
+
 ```
 docker build -t eu.gcr.io/test-k8s-252821/test-docker:055a3cc 
 ```
