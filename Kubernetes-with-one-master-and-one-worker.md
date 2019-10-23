@@ -1,0 +1,25 @@
+### try to install 2 nodes kubernetes manually
+- docker
+- kubectl kubeadm kubelet
+```
+curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
+
+cat << EOF | sudo tee /etc/apt/sources.list.d/kubernetes.list
+deb https://apt.kubernetes.io/ kubernetes-xenial main
+EOF
+
+sudo apt-get update
+
+sudo apt-get install -y kubelet=1.12.7-00 kubeadm=1.12.7-00 kubectl=1.12.7-00
+
+sudo apt-mark hold kubelet kubeadm kubectl
+```
+**it fails because it require at least 2 CPU cores**
+
+### install microk8s
+```
+snap install microk8s --classic
+sudo microk8s.status --wait-ready
+sudo microk8s.enable registry
+
+```
